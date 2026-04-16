@@ -1,0 +1,34 @@
+/* Main container (same card style) */
+.contact-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px 20px;
+
+  border: 3px solid #5a2a55;
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image */
+.image {
+  width: 220px;
+  margin-bottom: 20px;
+}
+
+/* Heading */
+.heading {
+  font-size: 40px;
+  color: #5a2a55;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 18px;
+  color: #555;
+  text-align: center;
+}
